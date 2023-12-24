@@ -1,0 +1,1 @@
+All rights reserved to MyResidency. Please contact HRSupport@myResidency.com
